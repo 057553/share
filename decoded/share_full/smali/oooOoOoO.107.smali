@@ -67,7 +67,7 @@
 
     invoke-direct {p1}, Landroid/content/IntentFilter;-><init>()V
 
-    const-string v0, "com.hengye.share.playstatechanged"
+    const-string v0, "com.hengye.share.miuix.playstatechanged"
 
     invoke-virtual {p1, v0}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 

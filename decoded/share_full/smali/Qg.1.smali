@@ -101,12 +101,12 @@
 
     if-eqz v0, :cond_1
 
-    const-string v0, "com.hengye.share.pause"
+    const-string v0, "com.hengye.share.miuix.pause"
 
     goto :goto_0
 
     :cond_1
-    const-string v0, "com.hengye.share.start"
+    const-string v0, "com.hengye.share.miuix.start"
 
     :goto_0
     invoke-virtual {v2, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;

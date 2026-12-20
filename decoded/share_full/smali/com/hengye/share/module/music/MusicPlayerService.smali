@@ -169,7 +169,7 @@
 
     invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    const-string p1, "com.hengye.share.start"
+    const-string p1, "com.hengye.share.miuix.start"
 
     invoke-virtual {v0, p1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
@@ -357,7 +357,7 @@
 
     new-instance v2, Landroid/content/Intent;
 
-    const-string v4, "com.hengye.share.togglepause"
+    const-string v4, "com.hengye.share.miuix.togglepause"
 
     invoke-direct {v2, v4}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
@@ -407,7 +407,7 @@
 
     new-instance v0, Landroid/content/Intent;
 
-    const-string v2, "com.hengye.share.stop"
+    const-string v2, "com.hengye.share.miuix.stop"
 
     invoke-direct {v0, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
@@ -636,7 +636,7 @@
 
     invoke-virtual {v0, p1, p2}, LoOooO;->O000000o(J)V
 
-    const-string p1, "com.hengye.share.positionchanged"
+    const-string p1, "com.hengye.share.miuix.positionchanged"
 
     invoke-virtual {p0, p1}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -651,7 +651,7 @@
 
     move-result-object v0
 
-    const-string v1, "com.hengye.share.musicservicecommand"
+    const-string v1, "com.hengye.share.miuix.musicservicecommand"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -673,7 +673,7 @@
     move-object v1, v2
 
     :goto_0
-    const-string v3, "com.hengye.share.start"
+    const-string v3, "com.hengye.share.miuix.start"
 
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -715,7 +715,7 @@
 
     if-nez p1, :cond_8
 
-    const-string p1, "com.hengye.share.togglepause"
+    const-string p1, "com.hengye.share.miuix.togglepause"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -734,7 +734,7 @@
 
     if-nez p1, :cond_7
 
-    const-string p1, "com.hengye.share.pause"
+    const-string p1, "com.hengye.share.miuix.pause"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -766,7 +766,7 @@
 
     if-nez p1, :cond_6
 
-    const-string p1, "com.hengye.share.stop"
+    const-string p1, "com.hengye.share.miuix.stop"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -814,7 +814,7 @@
 .method public final O000000o(Ljava/lang/String;)V
     .locals 2
 
-    const-string v0, "com.hengye.share.playstatechanged"
+    const-string v0, "com.hengye.share.miuix.playstatechanged"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -953,7 +953,7 @@
 
     invoke-virtual {p0, p2, v3}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o([JI)V
 
-    const-string p2, "com.hengye.share.queuechanged"
+    const-string p2, "com.hengye.share.miuix.queuechanged"
 
     invoke-virtual {p0, p2}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -978,7 +978,7 @@
 
     if-eqz p3, :cond_6
 
-    const-string p1, "com.hengye.share.metachanged"
+    const-string p1, "com.hengye.share.miuix.metachanged"
 
     invoke-virtual {p0, p1}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -1254,7 +1254,7 @@
 
     if-nez p1, :cond_3
 
-    const-string p1, "com.hengye.share.metachanged"
+    const-string p1, "com.hengye.share.miuix.metachanged"
 
     invoke-virtual {p0, p1}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -1594,7 +1594,7 @@
 .method public O0000Oo()V
     .locals 1
 
-    const-string v0, "com.hengye.share.refresh"
+    const-string v0, "com.hengye.share.miuix.refresh"
 
     invoke-virtual {p0, v0}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -1729,7 +1729,7 @@
 .method public O0000Ooo()V
     .locals 1
 
-    const-string v0, "com.hengye.share.refresh"
+    const-string v0, "com.hengye.share.miuix.refresh"
 
     invoke-virtual {p0, v0}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Ljava/lang/String;)V
 
@@ -1799,19 +1799,19 @@
 
     invoke-direct {v0}, Landroid/content/IntentFilter;-><init>()V
 
-    const-string v1, "com.hengye.share.musicservicecommand"
+    const-string v1, "com.hengye.share.miuix.musicservicecommand"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    const-string v1, "com.hengye.share.togglepause"
+    const-string v1, "com.hengye.share.miuix.togglepause"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    const-string v1, "com.hengye.share.pause"
+    const-string v1, "com.hengye.share.miuix.pause"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    const-string v1, "com.hengye.share.stop"
+    const-string v1, "com.hengye.share.miuix.stop"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
@@ -1853,7 +1853,7 @@
 
     invoke-direct {v0, p0, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    const-string v2, "com.hengye.share.shutdown"
+    const-string v2, "com.hengye.share.miuix.shutdown"
 
     invoke-virtual {v0, v2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 

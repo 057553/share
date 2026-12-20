@@ -402,7 +402,7 @@
 
     move-result-object p0
 
-    const-string v0, "com.hengye.share"
+    const-string v0, "com.hengye.share.miuix"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -637,7 +637,7 @@
     goto :goto_0
 
     :cond_1
-    const-string v1, "com.hengye.share"
+    const-string v1, "com.hengye.share.miuix"
 
     sput-object v1, LtQ;->O000000o:Ljava/lang/String;
 
@@ -647,7 +647,7 @@
 
     if-nez v1, :cond_3
 
-    const-string v1, "com.hengye.share"
+    const-string v1, "com.hengye.share.miuix"
 
     sput-object v1, LtQ;->O000000o:Ljava/lang/String;
 

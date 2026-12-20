@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="30" android:compileSdkVersionCodename="11" package="com.hengye.share" platformBuildVersionCode="30" platformBuildVersionName="11">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="30" android:compileSdkVersionCodename="11" package="com.hengye.share.miuix" platformBuildVersionCode="30" platformBuildVersionName="11">
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -76,7 +76,7 @@
         </service>
         <service android:exported="false" android:name="com.wbp.sdk.service.WBPServiceProxy"/>
         <provider android:authorities="com.wbp.sdk.WBPProvider.1004" android:exported="false" android:multiprocess="false" android:name="com.wbp.sdk.WBPProvider" android:process=":remote"/>
-        <provider android:authorities="com.hengye.share.model.ShareWeiboProvider" android:exported="false" android:name="com.hengye.share.model.provider.ShareWeiboProvider"/>
+        <provider android:authorities="com.hengye.share.miuix.model.ShareWeiboProvider" android:exported="false" android:name="com.hengye.share.model.provider.ShareWeiboProvider"/>
         <receiver android:exported="false" android:name="com.wbp.sdk.WBPMsgReceiver">
             <intent-filter>
                 <action android:name="com.wbp.sdk.msg.broadcast.1004"/>
@@ -89,10 +89,10 @@
         </receiver>
         <meta-data android:name="EasyGoClient" android:value="true"/>
         <meta-data android:name="android.max_aspect" android:value="2.4"/>
-        <provider android:authorities="com.hengye.share.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+        <provider android:authorities="com.hengye.share.miuix.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/b"/>
         </provider>
-        <provider android:authorities="com.hengye.share.share-init" android:exported="false" android:name="com.hengye.share.module.base.ShareProvider"/>
+        <provider android:authorities="com.hengye.share.miuix.share-init" android:exported="false" android:name="com.hengye.share.module.base.ShareProvider"/>
         <receiver android:exported="false" android:name="com.hengye.share.service.PublishTimingStatusBroadcastReceiver">
             <intent-filter>
                 <action android:name="com.hengye.share.ACTION_TIMING_PUBLISH"/>
@@ -190,7 +190,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
-                <data android:scheme="com.hengye.share.mention"/>
+                <data android:scheme="com.hengye.share.miuix.mention"/>
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
@@ -243,7 +243,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
-                <data android:scheme="com.hengye.share.http"/>
+                <data android:scheme="com.hengye.share.miuix.http"/>
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
@@ -494,7 +494,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
-                <data android:scheme="com.hengye.share.topic"/>
+                <data android:scheme="com.hengye.share.miuix.topic"/>
             </intent-filter>
         </activity>
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:label="@string/aqj" android:name="com.hengye.share.module.groupmanage.GroupManageActivity" android:screenOrientation="behind"/>
@@ -729,10 +729,10 @@
             </intent-filter>
         </receiver>
         <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
-        <provider android:authorities="com.hengye.share.plumber-installer" android:enabled="@bool/i" android:exported="false" android:name="leakcanary.internal.PlumberInstaller"/>
+        <provider android:authorities="com.hengye.share.miuix.plumber-installer" android:enabled="@bool/i" android:exported="false" android:name="leakcanary.internal.PlumberInstaller"/>
         <meta-data android:name="com.google.android.play.billingclient.version" android:value="3.0.0"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <provider android:authorities="com.hengye.share.FlurryContentProvider" android:exported="false" android:name="com.flurry.android.agent.FlurryContentProvider"/>
+        <provider android:authorities="com.hengye.share.miuix.FlurryContentProvider" android:exported="false" android:name="com.flurry.android.agent.FlurryContentProvider"/>
         <service android:name="com.hpplay.sdk.source.process.LelinkSdkService" android:process=":lelinkps">
             <intent-filter>
                 <action android:name="com.hpplay.sdk.source.LelinkSdkService.ACTION"/>

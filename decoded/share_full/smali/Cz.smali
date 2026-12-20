@@ -90,7 +90,7 @@
 
     invoke-direct {v1, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    const-string p0, "com.hengye.share.fileProvider"
+    const-string p0, "com.hengye.share.miuix.fileProvider"
 
     invoke-static {v0, p0, v1}, Landroidx/core/content/FileProvider;->O000000o(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
 
@@ -327,7 +327,7 @@
 .method public static O000000o()Ljava/lang/String;
     .locals 1
 
-    const-string v0, "com.hengye.share.fileProvider"
+    const-string v0, "com.hengye.share.miuix.fileProvider"
 
     return-object v0
 .end method
@@ -352,7 +352,7 @@
 
     move-result-object v1
 
-    const-string v3, "com.hengye.share.fileProvider"
+    const-string v3, "com.hengye.share.miuix.fileProvider"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

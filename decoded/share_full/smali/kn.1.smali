@@ -161,7 +161,7 @@
 
     iget-object v7, v7, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
 
-    const-string v8, "com.hengye.share"
+    const-string v8, "com.hengye.share.miuix"
 
     invoke-virtual {v8, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

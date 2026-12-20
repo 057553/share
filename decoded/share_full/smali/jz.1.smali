@@ -266,19 +266,19 @@
     :goto_0
     sget-object v1, Ljz;->O00000o0:Ljava/util/regex/Pattern;
 
-    const-string v2, "com.hengye.share.mention:"
+    const-string v2, "com.hengye.share.miuix.mention:"
 
     invoke-static {v0, v1, v2}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
     sget-object v1, Ljz;->O00000Oo:Ljava/util/regex/Pattern;
 
-    const-string v3, "com.hengye.share.topic:"
+    const-string v3, "com.hengye.share.miuix.topic:"
 
     invoke-static {v0, v1, v3}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
     sget-object v1, Ljz;->O000000o:Ljava/util/regex/Pattern;
 
-    const-string v4, "com.hengye.share.http:"
+    const-string v4, "com.hengye.share.miuix.http:"
 
     invoke-static {v0, v1, v4}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
@@ -976,7 +976,7 @@
 
     if-nez v1, :cond_1d
 
-    const-string v1, "com.hengye.share.http:https://m.weibo.cn"
+    const-string v1, "com.hengye.share.miuix.http:https://m.weibo.cn"
 
     invoke-static {v1}, Lo00OOO;->O000000o(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1768,7 +1768,7 @@
 
     add-int/2addr v3, v1
 
-    const-string v4, "com.hengye.share.mention:@"
+    const-string v4, "com.hengye.share.miuix.mention:@"
 
     invoke-static {v4, p0}, Lo00OOO;->O000000o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1811,7 +1811,7 @@
 
     add-int/2addr p1, v1
 
-    const-string v3, "com.hengye.share.http:"
+    const-string v3, "com.hengye.share.miuix.http:"
 
     invoke-static {v3, p0}, Lo00OOO;->O000000o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1872,7 +1872,7 @@
 
     add-int/2addr v6, v3
 
-    const-string v7, "com.hengye.share.mention:@"
+    const-string v7, "com.hengye.share.miuix.mention:@"
 
     invoke-static {v7, v4}, Lo00OOO;->O000000o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -2496,7 +2496,7 @@
     :cond_0
     sget-object v1, Ljz;->O000000o:Ljava/util/regex/Pattern;
 
-    const-string v2, "com.hengye.share.http:"
+    const-string v2, "com.hengye.share.miuix.http:"
 
     invoke-static {p1, v1, v2}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
@@ -2506,13 +2506,13 @@
 
     sget-object p0, Ljz;->O00000o0:Ljava/util/regex/Pattern;
 
-    const-string v1, "com.hengye.share.mention:"
+    const-string v1, "com.hengye.share.miuix.mention:"
 
     invoke-static {p1, p0, v1}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
     sget-object p0, Ljz;->O00000Oo:Ljava/util/regex/Pattern;
 
-    const-string v1, "com.hengye.share.topic:"
+    const-string v1, "com.hengye.share.miuix.topic:"
 
     invoke-static {p1, p0, v1}, LoOooOOOO;->O000000o(Landroid/text/Spannable;Ljava/util/regex/Pattern;Ljava/lang/String;)Z
 
@@ -2831,7 +2831,7 @@
 
     move-result v2
 
-    const-string v3, "com.hengye.share.mention:@"
+    const-string v3, "com.hengye.share.miuix.mention:@"
 
     invoke-static {v3, v0}, Lo00OOO;->O000000o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

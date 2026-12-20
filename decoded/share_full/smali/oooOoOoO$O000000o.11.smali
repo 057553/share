@@ -63,7 +63,7 @@
     goto :goto_0
 
     :cond_1
-    const-string v1, "com.hengye.share.metachanged"
+    const-string v1, "com.hengye.share.miuix.metachanged"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -76,7 +76,7 @@
     goto :goto_0
 
     :cond_2
-    const-string v1, "com.hengye.share.playstatechanged"
+    const-string v1, "com.hengye.share.miuix.playstatechanged"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

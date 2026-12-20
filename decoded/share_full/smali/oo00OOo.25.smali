@@ -2522,7 +2522,7 @@
 
     move-result v7
 
-    const-string v8, "com.hengye.share.mention:@"
+    const-string v8, "com.hengye.share.miuix.mention:@"
 
     invoke-static {v8, v2}, Lo00OOO;->O000000o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

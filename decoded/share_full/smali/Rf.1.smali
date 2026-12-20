@@ -72,7 +72,7 @@
 
     iget-object v1, p0, LRf;->O00000o0:Ljava/lang/String;
 
-    const-string v2, "com.hengye.share.http:"
+    const-string v2, "com.hengye.share.miuix.http:"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -97,7 +97,7 @@
     :cond_1
     iget-object v1, p0, LRf;->O00000o0:Ljava/lang/String;
 
-    const-string v3, "com.hengye.share.topic:"
+    const-string v3, "com.hengye.share.miuix.topic:"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -736,7 +736,7 @@
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    const-string v0, "com.hengye.share.mention:"
+    const-string v0, "com.hengye.share.miuix.mention:"
 
     invoke-virtual {v7, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -817,7 +817,7 @@
     goto/16 :goto_1
 
     :cond_0
-    const-string v0, "com.hengye.share.topic:"
+    const-string v0, "com.hengye.share.miuix.topic:"
 
     invoke-virtual {v7, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 

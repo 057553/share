@@ -370,7 +370,7 @@
 
     if-eqz v4, :cond_c
 
-    const-string v2, "com.hengye.share"
+    const-string v2, "com.hengye.share.miuix"
 
     invoke-virtual {v0, v5, v2}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 

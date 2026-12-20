@@ -18,7 +18,7 @@
 
     invoke-virtual {p0, v0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
 
-    const-string p1, "com.hengye.share.ACTION_TIMING_PUBLISH"
+    const-string p1, "com.hengye.share.miuix.ACTION_TIMING_PUBLISH"
 
     invoke-virtual {p0, p1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 

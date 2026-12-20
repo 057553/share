@@ -20,7 +20,7 @@
 
     sget-object v0, LNO;->O000000o:Landroid/content/UriMatcher;
 
-    const-string v1, "com.hengye.share.model.ShareWeiboProvider"
+    const-string v1, "com.hengye.share.miuix.model.ShareWeiboProvider"
 
     const-string v2, "private_group"
 

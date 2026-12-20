@@ -53,7 +53,7 @@
 
     const-string v0, "1105873110"
 
-    const-string v1, "com.hengye.share.fileProvider"
+    const-string v1, "com.hengye.share.miuix.fileProvider"
 
     invoke-static {v0, p1, v1}, Llja;->O000000o(Ljava/lang/String;Landroid/content/Context;Ljava/lang/String;)Llja;
 

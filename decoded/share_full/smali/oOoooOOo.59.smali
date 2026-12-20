@@ -998,7 +998,7 @@
 
     move-result-object v0
 
-    const-string v1, "com.hengye.share"
+    const-string v1, "com.hengye.share.miuix"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

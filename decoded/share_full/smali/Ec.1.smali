@@ -594,7 +594,7 @@
     goto :goto_2
 
     :sswitch_1
-    const-string v0, "com.hengye.share"
+    const-string v0, "com.hengye.share.miuix"
 
     invoke-virtual {p2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

@@ -51,7 +51,7 @@
 
     iget-object p1, p0, LoooOooo;->O000000o:Lcom/hengye/share/module/music/MusicPlayerService;
 
-    const-string p2, "com.hengye.share.playstatechanged"
+    const-string p2, "com.hengye.share.miuix.playstatechanged"
 
     invoke-static {p1, p2}, Lcom/hengye/share/module/music/MusicPlayerService;->O000000o(Lcom/hengye/share/module/music/MusicPlayerService;Ljava/lang/String;)V
 
