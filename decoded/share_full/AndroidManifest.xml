@@ -26,8 +26,8 @@
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <uses-feature android:name="android.hardware.camera2" android:required="false"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
-    <permission android:label="BroadcastReceiverPermission" android:name="com.wbp.sdk.broadcast.permission1004" android:protectionLevel="signature"/>
-    <uses-permission android:name="com.wbp.sdk.broadcast.permission1004"/>
+    <permission android:label="BroadcastReceiverPermission" android:name="com.hengye.share.miuix.broadcast.permission1004" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.hengye.share.miuix.broadcast.permission1004"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
