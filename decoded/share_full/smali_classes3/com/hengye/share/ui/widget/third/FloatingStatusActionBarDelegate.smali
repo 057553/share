@@ -96,7 +96,7 @@
     move-result v0
     iput-boolean v0, p0, Lcom/hengye/share/ui/widget/third/FloatingStatusActionBarDelegate;->nightMode:Z
     if-eqz v0, :light
-    const v1, -0x1fcbb8b2    # e034474e
+    const v1, -0x1fe3e3e2    # e01c1c1e
     goto :color
     :light
     const v1, -0x1f000001    # e0ffffff

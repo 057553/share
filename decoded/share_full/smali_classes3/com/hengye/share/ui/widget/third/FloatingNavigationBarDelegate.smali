@@ -319,7 +319,7 @@
 
     iput-boolean v3, p0, Lcom/hengye/share/ui/widget/third/FloatingNavigationBarDelegate;->nightMode:Z
 
-    const v1, -0xcbb8b2
+    const v1, -0xe3e3e2
 
     goto :goto_surface_resolved
 
@@ -2086,7 +2086,7 @@
 
     iput-boolean v2, p0, Lcom/hengye/share/ui/widget/third/FloatingNavigationBarDelegate;->nightMode:Z
 
-    const v1, -0xcbb8b2
+    const v1, -0xe3e3e2
 
     goto :goto_surface_refreshed
 
