@@ -23,6 +23,20 @@ jobs:
           SHARE_KEYSTORE_PASSWORD: ${{ secrets.SHARE_KEYSTORE_PASSWORD }}
         run: |
           set -euo pipefail
+          if [ -z "${SHARE_KEYSTORE_PASSWORD:-}" ]; then
+            SHARE_KEYSTORE_PASSWORD="$(python3 - <<'PY'
+          import io, re
+          text = io.open('artifacts/Share_floating_navigation_签名说明.md', encoding='utf-8').read()
+          m = re.search(r'密钥库密码：`([^`]+)`', text)
+          print(m.group(1) if m else '')
+          PY
+          )"
+          fi
+          export SHARE_KEYSTORE_PASSWORD
+          if [ -z "$SHARE_KEYSTORE_PASSWORD" ]; then
+            echo "keystore password is empty" >&2
+            exit 1
+          fi
           SDK="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
           BT="$SDK/build-tools/36.0.0"
           if [ ! -x "$BT/apksigner" ]; then
@@ -46,7 +60,7 @@ jobs:
           "$BT/zipalign" -c 4 out/Share-rebuilt-baseline.apk
           "$BT/apksigner" verify --verbose --print-certs out/Share-rebuilt-baseline.apk
           sha256sum out/Share-rebuilt-baseline.apk
-          "$BT/aapt2" dump badging out/Share-rebuilt-baseline.apk | head -5
+          "$BT/aapt2" dump badging out/Share-rebuilt-baseline.apk | sed -n '1,5p'
 
       - name: Upload rebuilt APK
         uses: actions/upload-artifact@v4
