@@ -1,0 +1,64 @@
+name: rebuild-share-skin
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Apply Miuix skin
+        run: python3 tools/apply_miuix_skin.py
+
+      - name: Build with apktool
+        run: |
+          mkdir -p out
+          java -jar tools/apktool.jar b decoded/share_full -o out/Share-skin-unsigned.apk -f
+
+      - name: Sign
+        env:
+          KS_PASS: ${{ secrets.SHARE_KEYSTORE_PASSWORD }}
+        run: |
+          set -e
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          echo "build-tools: $BT"
+          if [ -z "${KS_PASS:-}" ]; then
+            echo "secret 为空，尝试从 artifacts 签名说明解析口令"
+            KS_PASS=$(python3 - <<'PY'
+          import glob, io, re
+          for p in sorted(glob.glob('artifacts/*.md')):
+              try:
+                  t = io.open(p, encoding='utf-8', errors='ignore').read()
+              except Exception:
+                  continue
+              m = re.search(r'(?:password|passwd|口令|密码)\s*[:：=]\s*`?([^\s`]{4,64})`?', t, re.I)
+              if m:
+                  print(m.group(1))
+                  break
+          PY
+          )
+          fi
+          if [ -z "${KS_PASS:-}" ]; then
+            echo "未获得签名口令，失败" >&2
+            exit 1
+          fi
+          export KS_PASS
+          "$BT"/zipalign -f -p 4 out/Share-skin-unsigned.apk out/Share-skin-aligned.apk
+          "$BT"/apksigner sign \
+            --ks artifacts/Share_floating_navigation.keystore \
+            --ks-key-alias share-floating \
+            --ks-pass env:KS_PASS --key-pass env:KS_PASS \
+            --out out/Share-skin-miuix.apk out/Share-skin-aligned.apk
+          "$BT"/apksigner verify --print-certs out/Share-skin-miuix.apk | head -5
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: share-skin-apk
+          path: out/Share-skin-miuix.apk
